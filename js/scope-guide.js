@@ -15,6 +15,7 @@
         if (!Object.hasOwn(options, key)) return;
         const [title, price, explanation, limit] = options[key];
         for (const [id, value] of Object.entries({'scope-title': title, 'scope-price': price, 'scope-explanation': explanation, 'scope-limit': limit})) document.getElementById(id).textContent = value;
+        document.getElementById('scope-price').textContent += ' · Inversión inicial: $200.000 CLP, incluida en el total. Pagos por estado de avance según propuesta.';
         document.getElementById('scope-plan').href = '/#plan-' + key;
         const result = document.getElementById('scope-result');
         result.hidden = false;
