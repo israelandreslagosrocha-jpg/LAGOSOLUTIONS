@@ -14,10 +14,16 @@
         const key = document.getElementById('scope-need').value;
         if (!Object.hasOwn(options, key)) return;
         const [title, price, explanation, limit] = options[key];
-        for (const [id, value] of Object.entries({'scope-title': title, 'scope-price': price, 'scope-explanation': explanation, 'scope-limit': limit})) document.getElementById(id).textContent = value;
+        for (const [id, value] of Object.entries({'scope-title': title, 'scope-price': window.ofertasLago?.[key]?.resumen ?? price, 'scope-explanation': explanation, 'scope-limit': limit})) document.getElementById(id).textContent = value;
         document.getElementById('scope-price').textContent += ' · Inversión inicial: $200.000 CLP, incluida en el total. Pagos por estado de avance según propuesta.';
         document.getElementById('scope-plan').href = '/#plan-' + key;
         const result = document.getElementById('scope-result');
+        window.LagoAnalytics?.track('guide_result', {plan:key});
+        const boton = result.querySelector('button');
+        boton.onclick = () => {
+            const selector = document.getElementById('modal-plan');
+            selector.selectedIndex = Object.keys(options).indexOf(key) + 1;
+        };
         result.hidden = false;
         result.focus();
     });

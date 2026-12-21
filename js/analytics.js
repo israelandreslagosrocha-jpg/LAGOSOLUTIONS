@@ -9,7 +9,7 @@
     const reject = document.getElementById('measurement-reject');
     const settings = document.querySelectorAll('[data-measurement-settings]');
     const status = document.getElementById('measurement-status');
-    const validEvents = new Set(['inquiry_open', 'inquiry_prepared', 'contact_channel_open', 'plan_sheet_open', 'project_open', 'generate_lead', 'inquiry_error']);
+    const validEvents = new Set(['offer_share','guide_result','inquiry_open', 'inquiry_prepared', 'contact_channel_open', 'plan_sheet_open', 'project_open', 'generate_lead', 'inquiry_error']);
     const values = {
         channel: new Set(['whatsapp', 'email', 'phone']),
         plan: new Set(['start', 'comercial', 'growth', 'pro', 'medida']),

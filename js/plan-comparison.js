@@ -40,7 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const card = (key) => {
         const plan = plans[key];
         const article = element('article', '', 'plan-compare-card');
-        article.append(element('h4', plan.title), element('span', plan.price, 'plan-compare-price'), element('p', plan.purpose));
+        article.append(element('h4', plan.title), element('span', window.ofertasLago?.[key]?.resumen ?? plan.price, 'plan-compare-price'), element('p', plan.purpose));
         const list = document.createElement('dl');
         plan.rows.forEach(([name, value]) => list.append(element('dt', name), element('dd', value)));
         const link = element('a', 'Ver alcance del plan ↓');

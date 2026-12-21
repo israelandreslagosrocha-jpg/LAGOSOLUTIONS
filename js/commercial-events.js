@@ -3,7 +3,7 @@
  */
 (() => {
     'use strict';
-    const events = new Set(['inquiry_open', 'inquiry_prepared', 'contact_channel_open', 'plan_sheet_open', 'project_open', 'generate_lead', 'inquiry_error']);
+    const events = new Set(['offer_share','guide_result','inquiry_open', 'inquiry_prepared', 'contact_channel_open', 'plan_sheet_open', 'project_open', 'generate_lead', 'inquiry_error']);
     const channels = new Set(['whatsapp', 'email', 'phone']);
     const plans = new Set(['start', 'comercial', 'growth', 'pro', 'medida']);
     const projects = new Set(['harmonigrid-com', 'harmonigrid-app', 'bandabruna', 'logos', 'sforzato', 'naty', 'ross']);
@@ -22,7 +22,8 @@
         if (!element) return;
         if (element.matches('.trigger-modal')) track('inquiry_open');
         const card = element.closest('.plan-card');
-        const plan = card?.id.replace('plan-', '');
+        const plan = card?.id.replace('plan-', '') || element.closest('[data-oferta]')?.dataset.oferta;
+        if (element.matches('[data-share]')) return track('offer_share', {plan});
         if (element.matches('.btn-plan-download')) track('plan_sheet_open', {plan});
         const project = element.closest('.project-slide')?.id.replace('card-', '');
         if (element.matches('.project-preview, .portfolio-link-btn')) track('project_open', {project});

@@ -47,7 +47,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
     <!-- Stylesheet with Cache Buster Version -->
-    <link rel="stylesheet" href="style.css?v=4.0.1">
+    <link rel="stylesheet" href="style.css?v=4.1.0">
 
     <!-- Schema.org Markup -->
     <script type="application/ld+json">
@@ -71,6 +71,7 @@
       "knowsAbout": ["Diseño web", "Landing pages", "Aplicaciones web", "SEO técnico", "Integración de sistemas"]
     }
     </script>
+    <script src="js/ofertas.js?v=1" defer></script>
 </head>
 
 <body>
@@ -139,12 +140,19 @@
     <main id="main-content">
 <header class="hero-section commercial-hero"><div class="container hero-container">
  <div class="hero-main-content"><p class="hero-eyebrow">DISEÑO Y DESARROLLO DIGITAL · CHILE</p><h1 class="hero-title">Diseño web y aplicaciones <span class="accent-green">a medida.</span></h1>
- <p class="hero-subtitle">Desde una landing para recibir consultas hasta una plataforma con usuarios y panel de gestión. Construimos lo que necesita el próximo paso de tu negocio.</p>
- <div class="hero-actions"><button type="button" class="btn-pill-navy trigger-modal" id="hero-cta-btn">COTIZAR MI PROYECTO ↗</button><a href="#proyectos" class="btn-pill-outline" id="hero-secondary-btn">VER PROYECTOS</a></div>
- <p class="hero-microcopy">Planes desde $200.000 CLP · Alcance acordado antes de empezar</p>
- <div class="hero-routes"><a href="landing-pages.html">Necesito una landing ↗</a><a href="aplicaciones-web.html">Necesito una aplicación ↗</a></div></div>
+ <p class="hero-subtitle">Diseñamos webs para que tus clientes encuentren tus servicios y te contacten. Si necesitas gestionar esas consultas, también construimos el sistema para tu equipo.</p>
+ <div class="hero-actions"><a class="btn-pill-navy" id="hero-cta-btn" href="https://wa.me/56961996576?text=Hola%20Israel%2C%20quiero%20cotizar%20mi%20web" target="_blank" rel="noopener">COTIZAR POR WHATSAPP ↗</a><a href="#proyectos" class="btn-pill-outline" id="hero-secondary-btn">VER PROYECTOS</a></div>
+ <p class="hero-microcopy">Inversión inicial de $200.000 CLP · 12 meses de hosting incluido</p>
+ <a data-campana hidden class="promo-link" href="#ofertas">Hasta 42,86% de descuento · Elegir plan ↓</a><div class="hero-routes"><a href="landing-pages.html">Necesito una landing ↗</a><a href="aplicaciones-web.html">Necesito una aplicación ↗</a></div></div>
  <div class="hero-showcase"><a class="showcase-main" href="#proyectos" aria-label="Explorar proyectos web de LagoSolutions"><span class="showcase-bar"><i aria-hidden="true"></i> PROYECTOS EN PRODUCCIÓN</span><img src="assets/projects/harmonigrid-com.webp" alt="Web de HarmoniGrid: identidad visual y presentación de producto" width="1280" height="720" fetchpriority="high"><span class="showcase-caption">HarmoniGrid · Web de producto</span></a><a class="showcase-secondary" href="#proyectos" aria-label="Ver aplicaciones desarrolladas"><img src="assets/projects/harmonigrid-app.webp" alt="Editor musical de HarmoniGrid: aplicación web en producción" width="1280" height="720"><span>Y detrás, una aplicación real ↗</span></a></div>
  </div></header>
+<section data-campana hidden id="ofertas"><div class="container">
+<p class="hero-eyebrow">21 DIC 2026 — 19 ENE 2027 · CHILE</p>
+<h2>Elige tu plan con descuento</h2>
+<p>Incluye una auditoría express gratuita. Comparte tu web para recibir tres recomendaciones o cuéntanos tu idea si todavía no tienes sitio.</p>
+<div id="ofertas-lista"></div>
+<p class="condiciones">El código se incluye en tu mensaje. Envíalo por WhatsApp o correo hasta el 19 de enero de 2027 inclusive, hora de Santiago. El abono inicial de $200.000 CLP se descuenta del total y el saldo se paga por avance. En A MEDIDA el descuento corresponde al precio base. Los módulos adicionales se cotizan por separado.</p>
+</div></section>
 <section id="proyectos" class="portfolio-section">
             <div class="container">
                 <div class="portfolio-header reveal">
@@ -163,6 +171,117 @@
                     </div>
                     <p class="projects-hint">Desliza para explorar · Abre cada sitio para conocerlo en vivo.</p>
                     <div class="portfolio-grid" id="projects-track" tabindex="0" aria-label="Galería de proyectos; usa las flechas para navegar">
+<article class="portfolio-card project-slide" id="card-logos"><a class="project-preview" href="https://logosarquitectura.cl/" target="_blank" rel="noopener" aria-label="Visitar Logos Arquitectura"><span class="project-browser-bar"><span aria-hidden="true">● ● ●</span> www.logosarquitectura.cl</span><img src="assets/projects/logos-2026-10-17.jpg" alt="Vista general del sitio web de Logos Arquitectura" width="1280" height="720" loading="lazy" decoding="async"><span class="project-preview-label">Ver sitio en vivo ↗</span></a>
+                        <div class="portfolio-card-header">
+                            <span class="portfolio-badge-real">[ REAL — EN PRODUCCIÓN ]</span>
+                            <h3 class="portfolio-project-name">Logos Arquitectura</h3>
+                            <p class="portfolio-project-sub">Reconocimiento Oficial & Infraestructura Educacional · Chile</p>
+                        </div>
+
+<details class="project-case"><summary>Explorar el proyecto</summary>                        <!-- Conmutador Interactivo 4 Estados -->
+                        <div class="case-tabs" role="tablist" aria-label="Evolución de Logos Arquitectura">
+                            <button type="button" class="case-tab active" data-card="logos" data-state="antes" role="tab" aria-selected="true" aria-controls="logos-antes">SITUACIÓN</button>
+                            <button type="button" class="case-tab" data-card="logos" data-state="busco" role="tab" aria-selected="false" aria-controls="logos-busco">QUÉ NECESITABA</button>
+                            <button type="button" class="case-tab" data-card="logos" data-state="construyo" role="tab" aria-selected="false" aria-controls="logos-construyo">QUÉ SE CONSTRUYÓ</button>
+                            <button type="button" class="case-tab" data-card="logos" data-state="actual" role="tab" aria-selected="false" aria-controls="logos-actual">SISTEMA ACTUAL</button>
+                        </div>
+
+                        <div class="portfolio-card-body">
+                            <div class="case-state-panel active" id="logos-antes" role="tabpanel">
+                                <strong>SITUACIÓN INICIAL:</strong>
+                                <p>Necesidad de construir desde cero una presencia digital especializada para un nicho muy concreto de arquitectura y regularización educacional.</p>
+                            </div>
+                            <div class="case-state-panel" id="logos-busco" role="tabpanel">
+                                <strong>QUÉ NECESITABA EL NEGOCIO:</strong>
+                                <p>Comunicar un servicio de alta especialización técnica y captar sostenedores de colegios e instituciones que requieren asesoría en validación normativa MINEDUC (conocimiento técnico del cliente).</p>
+                            </div>
+                            <div class="case-state-panel" id="logos-construyo" role="tabpanel">
+                                <strong>QUÉ SE CONSTRUYÓ:</strong>
+                                <p>Sitio especializado en Reconocimiento Oficial e infraestructura educacional, con páginas por área, preguntas frecuentes y contacto directo por WhatsApp.</p>
+                            </div>
+                            <div class="case-state-panel" id="logos-actual" role="tabpanel">
+                                <strong>SISTEMA ACTUAL EN PRODUCCIÓN:</strong>
+                                <p>Sitio público con asesoría para establecimientos nuevos, ampliaciones y observaciones, además de áreas técnico-pedagógica, habitacional e inmobiliaria.</p>
+                            </div>
+
+                            <div class="portfolio-detail-item" style="margin-top: 16px;">
+                                <strong>CAPACIDAD TÉCNICA (INFORMACIÓN SECUNDARIA):</strong>
+                                <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 6px;">Navegación por servicios y situaciones del cliente, preguntas frecuentes y solicitud de revisión inicial.</p>
+                                <div class="portfolio-tech-tags">
+                                    <span class="tech-tag">Web de servicios</span>
+                                    <span class="tech-tag">Navegación por áreas</span>
+                                    <span class="tech-tag">Contacto directo</span>
+                                </div>
+                            </div>
+
+                            <div class="portfolio-evidence-box">
+                                <strong>ESTADO DE EVIDENCIA:</strong>
+                                <p>✓ Estructura orientada a captación B2B en producción activa.</p>
+                                <span class="unmeasured-note">* Tasa de cierre final de contratos no medida.</span>
+                            </div>
+                        </div>
+</details>                        <div class="portfolio-card-footer"><a class="project-case-link" href="proyecto-logos.html">Conocer el proyecto →</a>
+                            <a href="https://logosarquitectura.cl/" target="_blank" rel="noopener" class="portfolio-link-btn">
+                                Visitar Sitio Real: logosarquitectura.cl ↗
+                            </a>
+                        </div>
+                    </article>
+<article class="portfolio-card project-slide" id="card-naty"><a class="project-preview" href="https://natyentrenadora.com/" target="_blank" rel="noopener" aria-label="Visitar Naty Entrenadora"><span class="project-browser-bar"><span aria-hidden="true">● ● ●</span> www.natyentrenadora.com</span><img src="assets/projects/naty.webp" alt="Vista general del sitio web de Naty Entrenadora" width="1280" height="720" loading="lazy" decoding="async"><span class="project-preview-label">Ver sitio en vivo ↗</span></a>
+                        <div class="portfolio-card-header">
+                            <span class="portfolio-badge-real">[ REAL — EN PRODUCCIÓN ]</span>
+                            <h3 class="portfolio-project-name">Naty Entrenadora</h3>
+                            <p class="portfolio-project-sub">Entrenamiento Online & Membresía Digital · Chile</p>
+                        </div>
+
+<details class="project-case"><summary>Explorar el proyecto</summary>                        <!-- Conmutador Interactivo 4 Estados -->
+                        <div class="case-tabs" role="tablist" aria-label="Evolución de Naty Entrenadora">
+                            <button type="button" class="case-tab active" data-card="naty" data-state="antes" role="tab" aria-selected="true" aria-controls="naty-antes">SITUACIÓN</button>
+                            <button type="button" class="case-tab" data-card="naty" data-state="busco" role="tab" aria-selected="false" aria-controls="naty-busco">QUÉ NECESITABA</button>
+                            <button type="button" class="case-tab" data-card="naty" data-state="construyo" role="tab" aria-selected="false" aria-controls="naty-construyo">QUÉ SE CONSTRUYÓ</button>
+                            <button type="button" class="case-tab" data-card="naty" data-state="actual" role="tab" aria-selected="false" aria-controls="naty-actual">SISTEMA ACTUAL</button>
+                        </div>
+
+                        <div class="portfolio-card-body">
+                            <div class="case-state-panel active" id="naty-antes" role="tabpanel">
+                                <strong>CONTEXTO DEL PROYECTO:</strong>
+                                <p>Entrenamiento online para mujeres, con una propuesta de membresía que combina clases en vivo y contenido para entrenar a su propio ritmo.</p>
+                            </div>
+                            <div class="case-state-panel" id="naty-busco" role="tabpanel">
+                                <strong>QUÉ NECESITABA EL NEGOCIO:</strong>
+                                <p>Presentar la metodología de Natalia, explicar la membresía y facilitar el acceso al registro y al portal de alumnas desde una experiencia digital coherente.</p>
+                            </div>
+                            <div class="case-state-panel" id="naty-construyo" role="tabpanel">
+                                <strong>QUÉ SE CONSTRUYÓ:</strong>
+                                <p>Sitio de presentación de la entrenadora, estructura comercial de membresía, preguntas frecuentes y rutas de registro, inicio de sesión y acceso al portal de alumnas.</p>
+                            </div>
+                            <div class="case-state-panel" id="naty-actual" role="tabpanel">
+                                <strong>SISTEMA ACTUAL EN PRODUCCIÓN:</strong>
+                                <p>Sitio público de membresía mensual con dos clases en vivo semanales, biblioteca de entrenamientos y rutas de inscripción y acceso al portal de alumnas.</p>
+                            </div>
+
+                            <div class="portfolio-detail-item" style="margin-top: 16px;">
+                                <strong>CAPACIDAD TÉCNICA (INFORMACIÓN SECUNDARIA):</strong>
+                                <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 6px;">Experiencia web orientada a una membresía online, con contenido multimedia y navegación hacia registro y portal de alumnas.</p>
+                                <div class="portfolio-tech-tags">
+                                    <span class="tech-tag">Membresía Online</span>
+                                    <span class="tech-tag">Contenido Multimedia</span>
+                                    <span class="tech-tag">Registro de Alumnas</span>
+                                    <span class="tech-tag">Portal de Alumnas</span>
+                                </div>
+                            </div>
+
+                            <div class="portfolio-evidence-box">
+                                <strong>ESTADO DE EVIDENCIA:</strong>
+                                <p>✓ Proyecto entregado y sitio público disponible.</p>
+                                <span class="unmeasured-note">* Resultados de inscripciones y retención no publicados.</span>
+                            </div>
+                        </div>
+</details>                        <div class="portfolio-card-footer"><a class="project-case-link" href="proyecto-naty.html">Conocer el proyecto →</a>
+                            <a href="https://natyentrenadora.com/" target="_blank" rel="noopener" class="portfolio-link-btn">
+                                Visitar Sitio Real: natyentrenadora.com ↗
+                            </a>
+                        </div>
+                    </article>
 <article class="portfolio-card project-slide" id="card-harmonigrid-com">
  <a class="project-preview" href="https://harmonigrid.com/" target="_blank" rel="noopener" aria-label="Visitar HarmoniGrid · Web"><span class="project-browser-bar"><span aria-hidden="true">● ● ●</span> harmonigrid.com</span><img src="assets/projects/harmonigrid-com.webp" alt="Vista general de HarmoniGrid · Web" width="1280" height="720" loading="lazy" decoding="async"><span class="project-preview-label">Ver sitio en vivo ↗</span></a>
  <div class="portfolio-card-header"><span class="portfolio-badge-real">NUEVO · EN PRODUCCIÓN</span><h3 class="portfolio-project-name">HarmoniGrid · Web</h3><p class="portfolio-project-sub">Presentación de producto · Música y creatividad</p><p class="project-description">Una web de producto con identidad propia, demostración interactiva de acordes y un recorrido que conecta la propuesta con el acceso a la aplicación.</p><div class="portfolio-tech-tags"><span class="tech-tag">Identidad visual</span><span class="tech-tag">Demo interactiva</span><span class="tech-tag">Web de producto</span></div></div>
@@ -230,61 +349,6 @@
                             </a>
                         </div>
                     </article>
-<article class="portfolio-card project-slide" id="card-logos"><a class="project-preview" href="https://logosarquitectura.cl/" target="_blank" rel="noopener" aria-label="Visitar Logos Arquitectura"><span class="project-browser-bar"><span aria-hidden="true">● ● ●</span> www.logosarquitectura.cl</span><img src="assets/projects/logos-2026-10-17.jpg" alt="Vista general del sitio web de Logos Arquitectura" width="1280" height="720" loading="lazy" decoding="async"><span class="project-preview-label">Ver sitio en vivo ↗</span></a>
-                        <div class="portfolio-card-header">
-                            <span class="portfolio-badge-real">[ REAL — EN PRODUCCIÓN ]</span>
-                            <h3 class="portfolio-project-name">Logos Arquitectura</h3>
-                            <p class="portfolio-project-sub">Reconocimiento Oficial & Infraestructura Educacional · Chile</p>
-                        </div>
-
-<details class="project-case"><summary>Explorar el proyecto</summary>                        <!-- Conmutador Interactivo 4 Estados -->
-                        <div class="case-tabs" role="tablist" aria-label="Evolución de Logos Arquitectura">
-                            <button type="button" class="case-tab active" data-card="logos" data-state="antes" role="tab" aria-selected="true" aria-controls="logos-antes">SITUACIÓN</button>
-                            <button type="button" class="case-tab" data-card="logos" data-state="busco" role="tab" aria-selected="false" aria-controls="logos-busco">QUÉ NECESITABA</button>
-                            <button type="button" class="case-tab" data-card="logos" data-state="construyo" role="tab" aria-selected="false" aria-controls="logos-construyo">QUÉ SE CONSTRUYÓ</button>
-                            <button type="button" class="case-tab" data-card="logos" data-state="actual" role="tab" aria-selected="false" aria-controls="logos-actual">SISTEMA ACTUAL</button>
-                        </div>
-
-                        <div class="portfolio-card-body">
-                            <div class="case-state-panel active" id="logos-antes" role="tabpanel">
-                                <strong>SITUACIÓN INICIAL:</strong>
-                                <p>Necesidad de construir desde cero una presencia digital especializada para un nicho muy concreto de arquitectura y regularización educacional.</p>
-                            </div>
-                            <div class="case-state-panel" id="logos-busco" role="tabpanel">
-                                <strong>QUÉ NECESITABA EL NEGOCIO:</strong>
-                                <p>Comunicar un servicio de alta especialización técnica y captar sostenedores de colegios e instituciones que requieren asesoría en validación normativa MINEDUC (conocimiento técnico del cliente).</p>
-                            </div>
-                            <div class="case-state-panel" id="logos-construyo" role="tabpanel">
-                                <strong>QUÉ SE CONSTRUYÓ:</strong>
-                                <p>Sitio especializado en Reconocimiento Oficial e infraestructura educacional, con páginas por área, preguntas frecuentes y contacto directo por WhatsApp.</p>
-                            </div>
-                            <div class="case-state-panel" id="logos-actual" role="tabpanel">
-                                <strong>SISTEMA ACTUAL EN PRODUCCIÓN:</strong>
-                                <p>Sitio público con asesoría para establecimientos nuevos, ampliaciones y observaciones, además de áreas técnico-pedagógica, habitacional e inmobiliaria.</p>
-                            </div>
-
-                            <div class="portfolio-detail-item" style="margin-top: 16px;">
-                                <strong>CAPACIDAD TÉCNICA (INFORMACIÓN SECUNDARIA):</strong>
-                                <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 6px;">Navegación por servicios y situaciones del cliente, preguntas frecuentes y solicitud de revisión inicial.</p>
-                                <div class="portfolio-tech-tags">
-                                    <span class="tech-tag">Web de servicios</span>
-                                    <span class="tech-tag">Navegación por áreas</span>
-                                    <span class="tech-tag">Contacto directo</span>
-                                </div>
-                            </div>
-
-                            <div class="portfolio-evidence-box">
-                                <strong>ESTADO DE EVIDENCIA:</strong>
-                                <p>✓ Estructura orientada a captación B2B en producción activa.</p>
-                                <span class="unmeasured-note">* Tasa de cierre final de contratos no medida.</span>
-                            </div>
-                        </div>
-</details>                        <div class="portfolio-card-footer"><a class="project-case-link" href="proyecto-logos.html">Conocer el proyecto →</a>
-                            <a href="https://logosarquitectura.cl/" target="_blank" rel="noopener" class="portfolio-link-btn">
-                                Visitar Sitio Real: logosarquitectura.cl ↗
-                            </a>
-                        </div>
-                    </article>
 <article class="portfolio-card project-slide" id="card-sforzato"><a class="project-preview" href="https://www.sforzatomusic.cl/" target="_blank" rel="noopener" aria-label="Visitar Sforzato Music"><span class="project-browser-bar"><span aria-hidden="true">● ● ●</span> www.sforzatomusic.cl</span><img src="assets/projects/sforzato-2026-10-17.jpg" alt="Vista general del sitio web de Sforzato Music" width="1280" height="720" loading="lazy" decoding="async"><span class="project-preview-label">Ver sitio en vivo ↗</span></a>
                         <div class="portfolio-card-header">
                             <span class="portfolio-badge-real">[ REAL — EN PRODUCCIÓN ]</span>
@@ -340,62 +404,6 @@
                             </a>
                         </div>
                     </article>
-<article class="portfolio-card project-slide" id="card-naty"><a class="project-preview" href="https://natyentrenadora.com/" target="_blank" rel="noopener" aria-label="Visitar Naty Entrenadora"><span class="project-browser-bar"><span aria-hidden="true">● ● ●</span> www.natyentrenadora.com</span><img src="assets/projects/naty.webp" alt="Vista general del sitio web de Naty Entrenadora" width="1280" height="720" loading="lazy" decoding="async"><span class="project-preview-label">Ver sitio en vivo ↗</span></a>
-                        <div class="portfolio-card-header">
-                            <span class="portfolio-badge-real">[ REAL — EN PRODUCCIÓN ]</span>
-                            <h3 class="portfolio-project-name">Naty Entrenadora</h3>
-                            <p class="portfolio-project-sub">Entrenamiento Online & Membresía Digital · Chile</p>
-                        </div>
-
-<details class="project-case"><summary>Explorar el proyecto</summary>                        <!-- Conmutador Interactivo 4 Estados -->
-                        <div class="case-tabs" role="tablist" aria-label="Evolución de Naty Entrenadora">
-                            <button type="button" class="case-tab active" data-card="naty" data-state="antes" role="tab" aria-selected="true" aria-controls="naty-antes">SITUACIÓN</button>
-                            <button type="button" class="case-tab" data-card="naty" data-state="busco" role="tab" aria-selected="false" aria-controls="naty-busco">QUÉ NECESITABA</button>
-                            <button type="button" class="case-tab" data-card="naty" data-state="construyo" role="tab" aria-selected="false" aria-controls="naty-construyo">QUÉ SE CONSTRUYÓ</button>
-                            <button type="button" class="case-tab" data-card="naty" data-state="actual" role="tab" aria-selected="false" aria-controls="naty-actual">SISTEMA ACTUAL</button>
-                        </div>
-
-                        <div class="portfolio-card-body">
-                            <div class="case-state-panel active" id="naty-antes" role="tabpanel">
-                                <strong>CONTEXTO DEL PROYECTO:</strong>
-                                <p>Entrenamiento online para mujeres, con una propuesta de membresía que combina clases en vivo y contenido para entrenar a su propio ritmo.</p>
-                            </div>
-                            <div class="case-state-panel" id="naty-busco" role="tabpanel">
-                                <strong>QUÉ NECESITABA EL NEGOCIO:</strong>
-                                <p>Presentar la metodología de Natalia, explicar la membresía y facilitar el acceso al registro y al portal de alumnas desde una experiencia digital coherente.</p>
-                            </div>
-                            <div class="case-state-panel" id="naty-construyo" role="tabpanel">
-                                <strong>QUÉ SE CONSTRUYÓ:</strong>
-                                <p>Sitio de presentación de la entrenadora, estructura comercial de membresía, preguntas frecuentes y rutas de registro, inicio de sesión y acceso al portal de alumnas.</p>
-                            </div>
-                            <div class="case-state-panel" id="naty-actual" role="tabpanel">
-                                <strong>SISTEMA ACTUAL EN PRODUCCIÓN:</strong>
-                                <p>Sitio público de membresía mensual con dos clases en vivo semanales, biblioteca de entrenamientos y rutas de inscripción y acceso al portal de alumnas.</p>
-                            </div>
-
-                            <div class="portfolio-detail-item" style="margin-top: 16px;">
-                                <strong>CAPACIDAD TÉCNICA (INFORMACIÓN SECUNDARIA):</strong>
-                                <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 6px;">Experiencia web orientada a una membresía online, con contenido multimedia y navegación hacia registro y portal de alumnas.</p>
-                                <div class="portfolio-tech-tags">
-                                    <span class="tech-tag">Membresía Online</span>
-                                    <span class="tech-tag">Contenido Multimedia</span>
-                                    <span class="tech-tag">Registro de Alumnas</span>
-                                    <span class="tech-tag">Portal de Alumnas</span>
-                                </div>
-                            </div>
-
-                            <div class="portfolio-evidence-box">
-                                <strong>ESTADO DE EVIDENCIA:</strong>
-                                <p>✓ Proyecto entregado y sitio público disponible.</p>
-                                <span class="unmeasured-note">* Resultados de inscripciones y retención no publicados.</span>
-                            </div>
-                        </div>
-</details>                        <div class="portfolio-card-footer"><a class="project-case-link" href="proyecto-naty.html">Conocer el proyecto →</a>
-                            <a href="https://natyentrenadora.com/" target="_blank" rel="noopener" class="portfolio-link-btn">
-                                Visitar Sitio Real: natyentrenadora.com ↗
-                            </a>
-                        </div>
-                    </article>
                     </div>
                     <div class="projects-dots" aria-label="Elegir proyecto" hidden></div>
                 </div>
@@ -442,29 +450,12 @@
                     <details><summary>¿Cuándo necesito backend y dashboard?</summary><p>Cuando necesitas guardar consultas y darles seguimiento dentro de un panel. GROWTH incorpora captura de contactos con origen de campaña y un dashboard básico. PRO añade gestión comercial por estados y un editor de contenido. Reservas, pagos, múltiples roles e integraciones se cotizan a medida.</p></details>
                     <details><summary>¿SEO y marketing significan que tendré clientes garantizados?</summary><p>El SEO técnico permite que los buscadores puedan interpretar tu web. La estrategia organiza páginas según lo que busca tu público y la medición registra acciones. Los resultados también dependen de demanda, competencia, tráfico y atención comercial. Ningún plan garantiza posiciones en Google ni ventas; publicidad, presupuesto de anuncios y SEO mensual se cotizan aparte.</p></details>
                     <details><summary>¿Un formulario requiere una cocina propia?</summary><p>Puede usar un proveedor externo para entregar el mensaje sin que tengas un backend propio. En START y COMERCIAL acordamos el destino del contacto. En GROWTH y PRO, además, la solicitud queda guardada en la base de datos del sistema para gestionarla desde tu panel.</p></details>
-                    <details><summary>¿Qué ocurre después de los 12 meses de hosting?</summary><p>El alcance publicado incluye configuración y hosting durante los primeros 12 meses. Antes de contratar, la propuesta debe indicar renovación, dominio, soporte, límites de uso y costes de servicios externos. El desarrollo se paga una vez; los servicios que se renuevan tienen sus propias condiciones.</p></details>
+                    <details><summary>¿Qué ocurre después de los 12 meses de hosting?</summary><p>El alcance publicado incluye configuración y hosting durante los primeros 12 meses. Antes de contratar, la propuesta debe indicar renovación, dominio, soporte, límites de uso y costes de servicios externos. El desarrollo se paga por avance según la propuesta; los servicios que se renuevan tienen sus propias condiciones.</p></details>
                     <p class="plan-scope-note"><strong>Elige capacidad, no complejidad innecesaria.</strong> Cada plan tiene un alcance concreto. Confirmamos páginas, funciones, contenido, plazo y costes externos en la propuesta antes de comenzar.</p>
                 </div>
 
-</details>                <div class="dossier-download-banner reveal">
-                    <div class="dossier-banner-content">
-                        <div class="dossier-icon-badge">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                        </div>
-                        <div class="dossier-banner-text">
-                            <h3>¿Necesitas presentar estas opciones a tu directorio o equipo?</h3>
-                            <p>Consulta las fichas de alcance o solicita el dossier por WhatsApp. Condición de pago vigente para todos los planes: inversión inicial de $200.000 CLP, imputada al total, y saldo por estado de avance. Las imágenes descargables anteriores pueden no reflejar esta actualización.</p>
-                        </div>
-                    </div>
-                    <div class="dossier-banner-actions">
-                        <a href="https://wa.me/56961996576?text=Hola%20Israel%2C%20quisiera%20recibir%20el%20dossier%20completo%20de%20los%205%20planes%20de%20LAGOSOLUTIONS." target="_blank" rel="noopener" class="btn-dossier-whatsapp">
-                            Solicitar Dossier Completo por WhatsApp ↗
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Grid de los 5 Planes -->
-                <div class="plans-carousel" role="region" aria-roledescription="carrusel" aria-label="Planes y fichas técnicas">
+</details>                <p class="condiciones">Todos los planes incluyen 12 meses de hosting. Acuerda el alcance, los pagos por avance y las renovaciones antes de comenzar.</p>
+                <div class="plans-carousel" role="region" aria-roledescription="carrusel" aria-label="Planes y condiciones">
                     <div class="plans-carousel-controls" hidden>
                         <button type="button" class="carousel-arrow" id="plan-prev" aria-label="Ver plan anterior" aria-controls="plans-track">←</button>
                         <p id="plan-slide-status" aria-live="polite" aria-atomic="true">1 de 5 · START</p>
@@ -496,10 +487,7 @@
                         </div>
 
                         <p class="plan-payment-note"><strong>Inversión inicial: $200.000 CLP</strong><br>Abono al valor total. Pagos por estado de avance según propuesta. En START, la inversión inicial cubre el total del plan.</p>
-<a class="plan-sheet-preview" href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072493/Plan_Start__Tu_Negocio_Online_i2eewf.png" target="_blank" rel="noopener" aria-label="Ampliar ficha del plan START">
-                            <img src="https://res.cloudinary.com/dhgifjpkh/image/upload/f_auto,q_auto,w_480/v1791072493/Plan_Start__Tu_Negocio_Online_i2eewf.png" alt="Vista previa de la ficha del plan START" width="320" height="480" loading="lazy" decoding="async">
-                            <span>Ampliar ficha ↗</span>
-                        </a>
+
 
                         <details class="plan-card-body plan-scope-details">
                             <summary>Ver qué incluye y qué queda fuera</summary>
@@ -534,10 +522,6 @@
                             <a href="https://wa.me/56961996576?text=Hola%20Israel%2C%20estuve%20revisando%20lagosolutions.cl%20y%20me%20interesa%20contratar%20el%20PLAN%20START%20(%24200.000)%20para%20mi%20negocio." target="_blank" rel="noopener" class="btn-plan-cta btn-plan-primary">
                                 QUIERO MI LANDING ↗
                             </a>
-                            <a href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072493/Plan_Start__Tu_Negocio_Online_i2eewf.png" target="_blank" rel="noopener" class="btn-plan-cta btn-plan-download" data-plan-name="PLAN-START-200K">
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                                Descargar Ficha HD
-                            </a>
                         </div>
                     </article>
 
@@ -558,10 +542,7 @@
                         </div>
 
                         <p class="plan-payment-note"><strong>Inversión inicial: $200.000 CLP</strong><br>Abono al valor total. Pagos por estado de avance según propuesta. El saldo se distribuye en los hitos acordados.</p>
-<a class="plan-sheet-preview" href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072493/Plan_Comercial__Web_para_Crecer_tkewfv.png" target="_blank" rel="noopener" aria-label="Ampliar ficha del plan COMERCIAL">
-                            <img src="https://res.cloudinary.com/dhgifjpkh/image/upload/f_auto,q_auto,w_480/v1791072493/Plan_Comercial__Web_para_Crecer_tkewfv.png" alt="Vista previa de la ficha del plan COMERCIAL" width="320" height="480" loading="lazy" decoding="async">
-                            <span>Ampliar ficha ↗</span>
-                        </a>
+
 
                         <details class="plan-card-body plan-scope-details">
                             <summary>Ver qué incluye y qué queda fuera</summary>
@@ -596,10 +577,6 @@
                             <a href="https://wa.me/56961996576?text=Hola%20Israel%2C%20estuve%20revisando%20lagosolutions.cl%20y%20me%20interesa%20el%20PLAN%20COMERCIAL%20(%24400.000)%20para%20mi%20empresa." target="_blank" rel="noopener" class="btn-plan-cta btn-plan-primary">
                                 QUIERO MI WEB COMERCIAL ↗
                             </a>
-                            <a href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072493/Plan_Comercial__Web_para_Crecer_tkewfv.png" target="_blank" rel="noopener" class="btn-plan-cta btn-plan-download" data-plan-name="PLAN-COMERCIAL-400K">
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                                Descargar Ficha HD
-                            </a>
                         </div>
                     </article>
 
@@ -620,10 +597,7 @@
                         </div>
 
                         <p class="plan-payment-note"><strong>Inversión inicial: $200.000 CLP</strong><br>Abono al valor total. Pagos por estado de avance según propuesta. El saldo se distribuye en los hitos acordados.</p>
-<a class="plan-sheet-preview" href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072492/Plan_Growth__Sistema_Web_Para_Negocios_hv7cmg.png" target="_blank" rel="noopener" aria-label="Ampliar ficha del plan GROWTH">
-                            <img src="https://res.cloudinary.com/dhgifjpkh/image/upload/f_auto,q_auto,w_480/v1791072492/Plan_Growth__Sistema_Web_Para_Negocios_hv7cmg.png" alt="Vista previa de la ficha del plan GROWTH" width="320" height="480" loading="lazy" decoding="async">
-                            <span>Ampliar ficha ↗</span>
-                        </a>
+
 
                         <details class="plan-card-body plan-scope-details">
                             <summary>Ver qué incluye y qué queda fuera</summary>
@@ -659,10 +633,6 @@
                             <a href="https://wa.me/56961996576?text=Hola%20Israel%2C%20estuve%20revisando%20lagosolutions.cl%20y%20me%20interesa%20el%20PLAN%20GROWTH%20(%24700.000)%20para%20mi%20negocio." target="_blank" rel="noopener" class="btn-plan-cta btn-plan-primary">
                                 QUIERO MI SISTEMA WEB ↗
                             </a>
-                            <a href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072492/Plan_Growth__Sistema_Web_Para_Negocios_hv7cmg.png" target="_blank" rel="noopener" class="btn-plan-cta btn-plan-download" data-plan-name="PLAN-GROWTH-700K">
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                                Descargar Ficha HD
-                            </a>
                         </div>
                     </article>
 
@@ -684,10 +654,7 @@
                         </div>
 
                         <p class="plan-payment-note"><strong>Inversión inicial: $200.000 CLP</strong><br>Abono al valor total. Pagos por estado de avance según propuesta. El saldo se distribuye en los hitos acordados.</p>
-<a class="plan-sheet-preview" href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072492/Plataforma_Pro_para_negocios_digitales_jsmfeg.png" target="_blank" rel="noopener" aria-label="Ampliar ficha del plan PRO">
-                            <img src="https://res.cloudinary.com/dhgifjpkh/image/upload/f_auto,q_auto,w_480/v1791072492/Plataforma_Pro_para_negocios_digitales_jsmfeg.png" alt="Vista previa de la ficha del plan PRO" width="320" height="480" loading="lazy" decoding="async">
-                            <span>Ampliar ficha ↗</span>
-                        </a>
+
 
                         <details class="plan-card-body plan-scope-details">
                             <summary>Ver qué incluye y qué queda fuera</summary>
@@ -724,10 +691,6 @@
                             <a href="https://wa.me/56961996576?text=Hola%20Israel%2C%20estuve%20revisando%20lagosolutions.cl%20y%20quiero%20cotizar%20el%20PLAN%20PRO%20(%241.000.000)%20con%20CMS%20y%20Dashboard." target="_blank" rel="noopener" class="btn-plan-cta btn-plan-featured">
                                 QUIERO MI PLATAFORMA WEB ↗
                             </a>
-                            <a href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072492/Plataforma_Pro_para_negocios_digitales_jsmfeg.png" target="_blank" rel="noopener" class="btn-plan-cta btn-plan-download" data-plan-name="PLAN-PRO-1M">
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                                Descargar Ficha HD
-                            </a>
                         </div>
                     </article>
 
@@ -748,10 +711,7 @@
                         </div>
 
                         <p class="plan-payment-note"><strong>Inversión inicial: $200.000 CLP</strong><br>Abono al valor total. Pagos por estado de avance según propuesta. El saldo se distribuye en los hitos acordados.</p>
-<a class="plan-sheet-preview" href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072492/Soluciones_Digitales_a_Medida_dhwyyn.png" target="_blank" rel="noopener" aria-label="Ampliar ficha del plan A MEDIDA">
-                            <img src="https://res.cloudinary.com/dhgifjpkh/image/upload/f_auto,q_auto,w_480/v1791072492/Soluciones_Digitales_a_Medida_dhwyyn.png" alt="Vista previa de la ficha del plan A MEDIDA" width="320" height="480" loading="lazy" decoding="async">
-                            <span>Ampliar ficha ↗</span>
-                        </a>
+
 
                         <details class="plan-card-body plan-scope-details">
                             <summary>Ver qué incluye y qué queda fuera</summary>
@@ -787,10 +747,6 @@
                         <div class="plan-card-footer">
                             <a href="https://wa.me/56961996576?text=Hola%20Israel%2C%20tengo%20un%20proyecto%20a%20medida%20que%20quisiera%20evaluar%20con%20LAGOSOLUTIONS." target="_blank" rel="noopener" class="btn-plan-cta btn-plan-custom-cta">
                                 HABLEMOS DE TU PROYECTO ↗
-                            </a>
-                            <a href="https://res.cloudinary.com/dhgifjpkh/image/upload/v1791072492/Soluciones_Digitales_a_Medida_dhwyyn.png" target="_blank" rel="noopener" class="btn-plan-cta btn-plan-download" data-plan-name="PROYECTO-A-MEDIDA-1.5M">
-                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                                Descargar Ficha HD
                             </a>
                         </div>
                     </article>
@@ -925,12 +881,12 @@
 
     <!-- MÓDULOS INDEPENDIENTES V3.1 -->
 
-    <script src="js/plan-comparison.js?v=1.0.1" defer></script>
+    <script src="js/plan-comparison.js?v=1.1.0" defer></script>
     <script src="js/plan-carousel.js?v=1.0.0" defer></script>
     <script src="js/projects-carousel.js?v=1.0.0" defer></script>
 
-    <script src="js/analytics.js?v=1.0.2" defer></script>
-    <script src="js/commercial-events.js?v=1.0.1" defer></script>
+    <script src="js/analytics.js?v=1.0.3" defer></script>
+    <script src="js/commercial-events.js?v=1.0.2" defer></script>
 
     <!-- SCRIPT PRINCIPAL CORE -->
     <script src="script.js?v=4.0.0" defer></script>
